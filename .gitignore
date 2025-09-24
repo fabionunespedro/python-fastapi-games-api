@@ -1,0 +1,22 @@
+# ambientes virtuais
+.venv/
+venv/
+
+# caches do Python
+__pycache__/
+*.pyc
+
+# configs de IDE
+.idea/
+.vscode/
+
+# variáveis de ambiente
+.env
+
+# caches de testes
+.mypy_cache/
+.pytest_cache/
+
+# pacotes de build/distribuição
+dist/
+build/
